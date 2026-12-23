@@ -1,9 +1,9 @@
 {
   "name": "vifersy-skills",
   "version": "0.1.0",
-  "description": "Alice 的个人技能集：start / end / update 生命周期与自我迭代。",
+  "description": "Alice 的个人技能集：start/new/end/update 生命周期与自我迭代，及 thinking 工具。",
   "author": {
     "name": "Alice"
   },
-  "skills": ["./skills/meta"]
+  "skills": ["./skills/meta", "./skills/thinking"]
 }

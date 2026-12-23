@@ -1,15 +1,21 @@
 # vifersy-skills
 
-我的个人技能集：生命周期命令 + 自我迭代。
+我的个人技能集：生命周期命令 + 自我迭代 + 思考工具。
 
 ## 是什么
 
-- `/vifersy-skills:start` —— 会话开始，加载 `preferences.md` 里的偏好（初始为空）。
-- `/vifersy-skills:new` —— 主动新建/修改技能：你带着念头来，它帮你按写作规范落地。
-- `/vifersy-skills:end` —— 会话收尾，通读对话，提议「新技能 / 改技能 / 加偏好」，经审核后落盘 + 本地 commit。
-- `/vifersy-skills:update` —— 把本地已提交的改动推送到远程，同步到别的机器。
+自维护（meta）：
+- `/vifersy-skills:start` —— 会话开始，加载 `preferences.md` 里的偏好。
+- `/vifersy-skills:new` —— 主动新建/修改技能。
+- `/vifersy-skills:end` —— 会话收尾，复盘对话 → 提议 → 审核 → 落盘。
+- `/vifersy-skills:update` —— 把本地已提交的改动推送到远程。
 
-技能正文用中文，骨架腔调仿照 [mattpocock-skills](https://github.com/mattpocock/skills)。
+思考工具（thinking）：
+- `/vifersy-skills:grill` —— 拷问：对想法做压力测试（可被自动触发）。
+- `/vifersy-skills:grill-me` —— 只拷问，不加载偏好。
+- `/vifersy-skills:start-grill` —— 加载偏好 + 拷问。
+
+技能正文用中文，骨架腔调仿照 [mattpocock-skills](https://github.com/mattpocock/skills)；`grill` 的方法改编自它的 grilling（MIT）。
 
 ## 安装（每台新机器跑一次）
 
@@ -21,17 +27,13 @@ git clone <你的远程> <你的目录>
 
 ## 日常
 
-进 Claude → `/vifersy-skills:start` → 干活 → 中途有想法就 `/vifersy-skills:new` → 收尾 `/vifersy-skills:end` 复盘 → 批准改动 → 想同步时 `/vifersy-skills:update`。
+进 Claude → `/vifersy-skills:start` → 干活 → 中途有想法就 `/vifersy-skills:new`、想拷问就 `/vifersy-skills:grill-me` → 收尾 `/vifersy-skills:end` → 想同步时 `/vifersy-skills:update`。
 
 ## 目录
 
 ```
-skills\meta\start\SKILL.md
-skills\meta\new\SKILL.md
-skills\meta\end\SKILL.md
-skills\meta\update\SKILL.md
-skills\meta\WRITING-SPEC.md  # 写作规范（end/new 共用）
-skills\meta\preferences.md   # 个人偏好
+skills\meta\...       # 自维护：start/new/end/update + WRITING-SPEC + preferences
+skills\thinking\...   # 思考工具：grill / grill-me / start-grill
 ```
 
 ## 换机器时
