@@ -32,7 +32,7 @@ disable-model-invocation: true
 
 ### 4. 落盘 + 本地提交
 
-只改仓库内 `skills/` 和 `preferences.md` 的文件。写完 `git add` + `git commit`（**不 push**），然后提醒：想同步到别的机器就跑 `/vifersy-skills:update`。
+只改仓库内 `skills/` 和 `preferences.md` 的文件。写完 `git add` + `git commit`（**不 push**），然后提醒：同一会话内 `/reload-plugins`、或开新对话才生效；想同步到别的机器才跑 `/vifersy-skills:update`。
 
 ## 边界
 

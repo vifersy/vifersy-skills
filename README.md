@@ -8,7 +8,7 @@
 - `/vifersy-skills:start` —— 会话开始，加载 `preferences.md` 里的偏好。
 - `/vifersy-skills:new` —— 主动新建/修改技能。
 - `/vifersy-skills:end` —— 会话收尾，复盘对话 → 提议 → 审核 → 落盘。
-- `/vifersy-skills:update` —— 把本地已提交的改动推送到远程。
+- `/vifersy-skills:update` —— 把本地已提交的改动推到你自己的私有库（地址记在 `LOCAL.md`）；本地使用不需要。
 
 思考工具（thinking）：
 - `/vifersy-skills:grill` —— 拷问：对想法做压力测试（可被自动触发）。

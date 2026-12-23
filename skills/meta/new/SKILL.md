@@ -27,7 +27,7 @@ argument-hint: "要新建或修改什么技能？"
 
 ### 4. 落盘 + 本地提交
 
-批准后写文件 + `git add` + `git commit`（**不 push**），然后提醒：想同步就跑 `/vifersy-skills:update`。
+批准后写文件 + `git add` + `git commit`（**不 push**），然后提醒：同一会话内 `/reload-plugins`、或开新对话生效；想同步才跑 `/vifersy-skills:update`。
 
 ## 边界
 

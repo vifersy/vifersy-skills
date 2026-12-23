@@ -2,3 +2,6 @@
 Thumbs.db
 Desktop.ini
 .DS_Store
+
+# 本地配置（各自一份，不入库）
+skills/meta/LOCAL.md
