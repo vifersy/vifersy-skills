@@ -13,8 +13,8 @@
 ## 安装（每台新机器跑一次）
 
 ```bash
-git clone <你的远程> D:/claude_workspace/vifersy-skills
-/plugin marketplace add D:/claude_workspace/vifersy-skills
+git clone <你的远程> <你的目录>
+/plugin marketplace add <你的目录>
 /plugin install vifersy-skills@vifersy
 ```
 
@@ -33,4 +33,4 @@ skills\meta\preferences.md   # 个人偏好
 
 ## 换机器时
 
-改各技能里写死的仓库路径 `D:/claude_workspace/vifersy-skills` 为新位置。
+无需改任何路径：技能按自身所在目录（base directory）自动定位仓库根。新机器只需 clone 到任意位置，再对那个位置跑一次 `/plugin marketplace add` + `/plugin install`。

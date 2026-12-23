@@ -8,7 +8,7 @@ disable-model-invocation: true
 
 通读本次对话，把值得沉淀的东西提炼成提议，交你审核，批准后才写文件。这是 vifersy-skills 唯一的自我迭代入口。
 
-仓库根：`D:/claude_workspace/vifersy-skills`（换机器就改这一处）。
+仓库根 = 本技能目录（base directory）往上三级（`../../../`）；git 命令用 `git -C <仓库根>`。
 
 ## 流程
 
@@ -22,7 +22,7 @@ disable-model-invocation: true
 
 - **新技能**：写成 `/vifersy-skills:<名字>`，一句话说清它干什么 + 什么时候用。
 - **改技能**：改哪个、改什么、为什么。
-- **加偏好**：往 `preferences.md` 追加一条。
+- **加偏好**：往 `preferences.md` 追加一条（一句话：什么时候，该怎么做）。
 
 提议要具体到「会写出什么」，不给「建议优化某技能」这种空话。没有值得沉淀的就说「没有」，不硬凑。
 

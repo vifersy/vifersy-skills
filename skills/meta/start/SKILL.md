@@ -6,7 +6,7 @@ disable-model-invocation: true
 
 # 开始会话
 
-读 `D:/claude_workspace/vifersy-skills/skills/meta/preferences.md`，把里面的偏好作为本次会话的默认行为准则，之后整场会话照做，不再重复确认。
+读 `../preferences.md`（相对本技能目录，调起时会给你 base directory），把里面的偏好作为本次会话的默认行为准则，之后整场会话照做，不再重复确认。
 
 - 文件为空：一句话说明「还没有记录偏好，正常干活即可」。
 - 文件非空：逐条读入并执行。
