@@ -6,6 +6,8 @@
 
 指人类一律写「用户」，不出现「你」「我」；对 agent 用祈使句（「读…」「写…」），不点出 agent。
 
+**例外**：`grill` 保留 Matt 式「你」指 agent（对话型 skill 的当面拷问语气）。
+
 ## 细则
 
 1. **frontmatter 三件**：`name` 短 kebab；`description` 一句话 = 名词短语定义 + 「当……时用」+ 触发场景（逗号分隔），不写解释从句；纯手动 skill 加 `disable-model-invocation: true`。
