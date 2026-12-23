@@ -1,0 +1,14 @@
+{
+  "name": "vifersy",
+  "owner": {
+    "name": "Alice"
+  },
+  "description": "Alice 的个人技能集（本地 marketplace）。",
+  "plugins": [
+    {
+      "name": "vifersy-skills",
+      "source": "./",
+      "description": "start / end / update 生命周期与自我迭代。"
+    }
+  ]
+}
