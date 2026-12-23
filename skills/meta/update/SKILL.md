@@ -1,12 +1,12 @@
 ---
 name: update
-description: 把本地已提交的改动推送到你自己的私有仓库。想跨机器同步或备份时调用；本地使用不需要。
+description: 把本地已提交的改动推送到你自己的私有仓库。
 disable-model-invocation: true
 ---
 
-# 同步（推到你的私有库）
+# 同步
 
-本地用**不需要**这个命令——`end`/`new` 改完直接开新对话就生效。它只做一件事：把本地已提交的改动推到**你自己的私有仓库**。
+把本地已提交的改动推到**你自己的私有仓库**。
 
 仓库根 = 本技能目录（base directory）往上三级（`../../../`）。
 
@@ -17,7 +17,7 @@ disable-model-invocation: true
 读 `<仓库根>/skills/meta/LOCAL.md` 里的 `repo:`。
 
 - 有地址 → 第 2 步。
-- 没有（或文件不存在）→ 停下，说：没配私有库。本地用不需要 push；要跨机器同步，按 `LOCAL.example.md` 建私有库、把地址写进 `LOCAL.md`，再跑本命令。
+- 没有（或文件不存在）→ 读LOCAL.example.md。
 
 ### 2. 推送到私有库
 

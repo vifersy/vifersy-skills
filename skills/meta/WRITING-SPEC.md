@@ -1,6 +1,6 @@
 # 写作规范
 
-写/改技能时照此来。摘自 Matt Pocock 的 skills：正文用中文、骨架腔调照抄。
+写/改技能时照此来。正文用中文。
 
 1. **frontmatter 三件**：`name` 短 kebab；`description` 一句话 = 名词短语定义 + 「当……时用」+ 触发场景（逗号分隔）；纯手动技能加 `disable-model-invocation: true`。
 2. **第一句就是指令，不铺垫**：不寒暄、不写背景、不解释模型已知道的话。
