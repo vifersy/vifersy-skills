@@ -39,3 +39,7 @@ skills\thinking\...   # 思考工具：grill / grill-me / start-grill
 ## 换机器时
 
 无需改任何路径：技能按自身所在目录（base directory）自动定位仓库根。新机器只需 clone 到任意位置，再对那个位置跑一次 `/plugin marketplace add` + `/plugin install`。
+
+## 许可
+
+MIT © 2026 vifersy。`grill` 改编自 [mattpocock-skills](https://github.com/mattpocock/skills) 的 grilling（MIT © Matt Pocock），出处已保留。
