@@ -9,7 +9,7 @@ git clone https://github.com/vifersy/vifersy-skills.git
 cd vifersy-skills
 ```
 
-然后在 Claude Code 里（停在 clone 出的 `vifersy-skills/` 目录）：
+然后在 Claude Code 里：
 
 ```bash
 /plugin marketplace add .
