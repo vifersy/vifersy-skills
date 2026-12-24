@@ -26,7 +26,7 @@ disable-model-invocation: true
 
 ### 3. 交由用户审核
 
-用户批准哪些，就只写哪些。写/改skill前先读 `../WRITING-SPEC.md`（写作规范）。
+用户批准哪些，就只写哪些。写/改skill前先读 `../WRITING.md`（写作规范）。
 
 ### 4. 落盘 + 本地提交
 

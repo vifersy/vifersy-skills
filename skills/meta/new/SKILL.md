@@ -7,7 +7,7 @@ argument-hint: "要新建或修改什么skill？"
 
 # 主动建/改skill
 
-和 `end` 的分工：`end` 从对话里被动挖，`new` 是用户主动带着念头来。用户是驱动方，只负责把用户说的落地。
+用户是驱动方，只负责把用户说的落地。
 
 仓库根 = 本skill目录（base directory）往上三级（`../../../`）。
 
@@ -19,7 +19,7 @@ argument-hint: "要新建或修改什么skill？"
 
 ### 2. 起草
 
-先读 `../WRITING-SPEC.md`（写作规范）。新建默认放 `skills/meta/<名字>/SKILL.md`；若要新分类目录，先改 `plugin.json` 的 `skills` 数组加上那个目录，再建文件。
+先读 `../WRITING.md`（写作规范）。新建默认放 `skills/meta/<名字>/SKILL.md`；若要新分类目录，先改 `plugin.json` 的 `skills` 数组加上那个目录，再建文件。
 
 ### 3. 用户审
 
